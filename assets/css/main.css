@@ -474,6 +474,11 @@ body:not(.home-page) .site-main {
   color: #4a1a6e;
 }
 
+.post-card__category--algorithms {
+  background: #d5f5e3;
+  color: #1e6b43;
+}
+
 .post-card__title {
   font-family: 'Lora', serif;
   font-size: 1.25rem;
