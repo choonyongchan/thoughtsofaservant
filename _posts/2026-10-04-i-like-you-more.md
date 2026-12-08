@@ -2,7 +2,7 @@
 title: "I Like You More! When Government Plays Matchmaker"
 subtitle: "FirstDate pairs public officers using a 60-year-old algorithm. It picks a side, and the side may matter less than the 33 questions you answered."
 date: 2026-10-04
-category: Opinion
+category: Algorithms
 tags: [Algorithms, Game Theory, Matching, Singapore]
 abstract: "FirstDate, GovTech's matchmaking pilot for public officers, runs on the Gale-Shapley stable matching algorithm. Through four imaginary singles, this post shows whom the algorithm favours, why a stable match is not always a good one, and why the decisions that matter most are made before the algorithm even runs."
 cover: /assets/images/covers/i-like-you-more.jpg

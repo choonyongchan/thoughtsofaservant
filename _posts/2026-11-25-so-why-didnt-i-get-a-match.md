@@ -2,7 +2,7 @@
 title: "So Why Didn't I Get a Match?"
 subtitle: "FirstDate can't match everyone, and that isn't a bug. Dealbreakers, crowding out, and what you can do about them."
 date: 2026-11-25
-category: Opinion
+category: Algorithms
 tags: [Algorithms, Game Theory, Matching, Singapore]
 abstract: "A follow-up to \"I Like You More!\". Some FirstDate users get no match, even when the numbers of men and women are balanced. This post shows how dealbreakers erase possible couples, the two ways a person ends up alone, what each of us can do about it, and what the platform could change to match more people."
 cover: /assets/images/covers/so-why-didnt-i-get-a-match.jpg
@@ -15,7 +15,7 @@ comments: true
 
 Bob (not his real name) finally got the message from FirstDate: *"We weren't able to find you a suitable match this cycle, and we'd rather wait than suggest someone who may not be right for you."* His colleagues spent the morning comparing date quests. Bob spent it wondering what was wrong with him.
 
-Probably nothing. FirstDate [never promised everyone a match each cycle](https://mothership.sg/2026/10/singapore-govtech-dating-site/), and an empty inbox is not a sign the algorithm broke. In [my last post]({{ '/opinion/i-like-you-more/' | relative_url }}), everyone found everyone acceptable, so with equal numbers of men and women everybody paired up. Real people have dealbreakers. Each dealbreaker deletes a possible couple before the maths starts. Delete enough, and people go unmatched even at a perfect 50:50 gender ratio.
+Probably nothing. FirstDate [never promised everyone a match each cycle](https://mothership.sg/2026/10/singapore-govtech-dating-site/), and an empty inbox is not a sign the algorithm broke. In [my last post]({{ '/algorithms/i-like-you-more/' | relative_url }}), everyone found everyone acceptable, so with equal numbers of men and women everybody paired up. Real people have dealbreakers. Each dealbreaker deletes a possible couple before the maths starts. Delete enough, and people go unmatched even at a perfect 50:50 gender ratio.
 
 **Being unmatched usually says more about the shape of the pool than about you.**
 
