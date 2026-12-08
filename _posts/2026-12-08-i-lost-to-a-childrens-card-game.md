@@ -20,6 +20,8 @@ I should have taken that as my cue to leave. This was a training session for vol
 
 The rules fit on a card. Take ten UNO cards numbered 0 to 9. Draw one: that is the target. Draw three more: those are your action cards. Use every action card once, in any order, with + or − between them, and land as close to the target as you can. The first card must be positive. The smallest gap wins.
 
+🃏 *Want to play first? [Jump to the game](#beat-the-bot) and take on the bot, then come back.*
+
 ![A target card showing 5 and action cards 2, 5 and 9. The expression 9 − 5 + 2 makes 6, a gap of 1](https://raw.githubusercontent.com/choonyongchan/thoughtsofaservant/refs/heads/main/assets/images/posts/i-lost-to-a-childrens-card-game/uno-deal.svg)
 
 Try it with 2, 5 and 9, target 5. The ten-year-olds slapped down 9 − 5 + 2 = 6, one away, in about five seconds. I got the same answer and then made the mistake of asking whether it was the best one.
@@ -237,9 +239,9 @@ You rarely need to invent the wheel; you need to reframe your problem until it l
 
 ## Beat the bot
 
-You and the bot get the same cards. The bot runs simulated annealing over cards and operators; its light is yellow while it thinks, green when done, and its answer stays hidden until you submit. Smaller gap wins. Start with three digits, then try 8 integers with ^ and %. Beat the bot? Post a screenshot in the comments.
+You and Robo the bot get the same cards. Drag your cards into the spaces on the table (or tap them), tap a chip to switch between + and −, then press **Show my hand!** Robo's light is yellow while it thinks and green when it is ready, and its cards stay face down until you show yours. Smaller gap wins a chip. Afterwards, open **How Robo thinks** to replay its simulated annealing step by step. Start with three digits, then open *Make it harder* and try 8 integers with ^ and %. Beat the bot? Post a screenshot in the comments.
 
-<div id="addsub-game" class="gs-demo addsub"></div>
+<div id="addsub-game" class="addsub"></div>
 <script src="{{ '/assets/js/addsub-game.js' | relative_url }}" defer></script>
 
 ---
