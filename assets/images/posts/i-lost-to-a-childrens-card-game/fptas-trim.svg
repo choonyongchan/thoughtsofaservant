@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 370" width="840" height="370" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Trimming the list of minus-pile totals</title><desc id="d">Four rows, one per card added. Each row shows the totals kept after trimming. 9 is dropped in round three and 6, the exact answer, is dropped in round four. The method picks 5.</desc>
+<rect width="840" height="370" rx="12" fill="#FFFFFF"/>
+<text x="30" y="40" font-size="18" fill="#2C2C2C" text-anchor="start" font-weight="600" >Trimming with δ = 20%: keep a total only if it is 20% bigger than the last one kept</text>
+<text x="30" y="64" font-size="13" fill="#6B7280" text-anchor="start" font-weight="400" >Cards 8, 3, 6, 5 and target 10. Totals above S − T = 12 are capped away.</text>
+<text x="140.0" y="100" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="400" >0</text>
+<text x="193.33333333333331" y="100" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="400" >1</text>
+<text x="246.66666666666666" y="100" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="400" >2</text>
+<text x="300.0" y="100" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="400" >3</text>
+<text x="353.3333333333333" y="100" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="400" >4</text>
+<text x="406.6666666666667" y="100" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="400" >5</text>
+<text x="460.0" y="100" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="400" >6</text>
+<text x="513.3333333333334" y="100" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="400" >7</text>
+<text x="566.6666666666666" y="100" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="400" >8</text>
+<text x="620.0" y="100" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="400" >9</text>
+<text x="673.3333333333334" y="100" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="400" >10</text>
+<text x="726.6666666666666" y="100" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="400" >11</text>
+<text x="780.0" y="100" font-size="11" fill="#6B7280" text-anchor="middle" font-weight="400" >12</text>
+<line x1="460.0" y1="106" x2="460.0" y2="330" stroke="#F5C518" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="460.0" y="352" font-size="12" fill="#B8860B" text-anchor="middle" font-weight="700" >target weight (S − T) / 2 = 6</text>
+<text x="116" y="145" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >add 8</text>
+<line x1="140" y1="140" x2="780" y2="140" stroke="#E5E7EB" stroke-width="2"/>
+<circle cx="140.0" cy="140" r="9" fill="#2a78d6"/>
+<circle cx="566.6666666666666" cy="140" r="9" fill="#2a78d6"/>
+<text x="116" y="197" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >add 3</text>
+<line x1="140" y1="192" x2="780" y2="192" stroke="#E5E7EB" stroke-width="2"/>
+<circle cx="140.0" cy="192" r="9" fill="#2a78d6"/>
+<circle cx="300.0" cy="192" r="9" fill="#2a78d6"/>
+<circle cx="566.6666666666666" cy="192" r="9" fill="#2a78d6"/>
+<circle cx="726.6666666666666" cy="192" r="9" fill="#2a78d6"/>
+<text x="116" y="249" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >add 6</text>
+<line x1="140" y1="244" x2="780" y2="244" stroke="#E5E7EB" stroke-width="2"/>
+<circle cx="140.0" cy="244" r="9" fill="#2a78d6"/>
+<circle cx="300.0" cy="244" r="9" fill="#2a78d6"/>
+<circle cx="460.0" cy="244" r="9" fill="#2a78d6"/>
+<circle cx="566.6666666666666" cy="244" r="9" fill="#2a78d6"/>
+<circle cx="620.0" cy="244" r="9" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+<g stroke="#6B7280" stroke-width="2"><line x1="615.0" y1="239" x2="625.0" y2="249"/><line x1="615.0" y1="249" x2="625.0" y2="239"/></g>
+<circle cx="726.6666666666666" cy="244" r="9" fill="#2a78d6"/>
+<text x="116" y="301" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >add 5</text>
+<line x1="140" y1="296" x2="780" y2="296" stroke="#E5E7EB" stroke-width="2"/>
+<circle cx="140.0" cy="296" r="9" fill="#2a78d6"/>
+<circle cx="300.0" cy="296" r="9" fill="#2a78d6"/>
+<circle cx="406.6666666666667" cy="296" r="9" fill="#2a78d6"/>
+<circle cx="460.0" cy="296" r="9" fill="#FFFFFF" stroke="#D62828" stroke-width="2"/>
+<g stroke="#D62828" stroke-width="2"><line x1="455.0" y1="291" x2="465.0" y2="301"/><line x1="455.0" y1="301" x2="465.0" y2="291"/></g>
+<circle cx="566.6666666666666" cy="296" r="9" fill="#2a78d6"/>
+<circle cx="726.6666666666666" cy="296" r="9" fill="#2a78d6"/>
+<text x="634.0" y="232" font-size="12" fill="#6B7280" text-anchor="start" font-weight="400" >9 is within 20% of 8: dropped</text>
+<text x="474.0" y="322" font-size="12" fill="#D62828" text-anchor="start" font-weight="700" >6 was the exact answer, dropped as a "copy" of 5</text>
+<circle cx="406.6666666666667" cy="296" r="15" fill="none" stroke="#8B5CF6" stroke-width="3"/>
+<text x="388.6666666666667" y="326" font-size="12" fill="#8B5CF6" text-anchor="end" font-weight="700" >picked: 5</text>
+</svg>

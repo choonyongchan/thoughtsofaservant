@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 340" width="840" height="340" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Number bond for 9 − 5 + 2</title><desc id="d">An expression tree drawn as a number bond. 9 and 5 join with a minus to make 4, then 4 and 2 join with a plus to make 6.</desc>
+<rect width="840" height="340" rx="12" fill="#FFFFFF"/>
+<text x="30" y="40" font-size="18" fill="#2C2C2C" text-anchor="start" font-weight="600" >The number bond for 9 − 5 + 2</text>
+<text x="30" y="64" font-size="13" fill="#6B7280" text-anchor="start" font-weight="400" >The same tree a primary school child draws, read from the bottom up.</text>
+<line x1="420" y1="115" x2="330" y2="200" stroke="#2C2C2C" stroke-width="2" opacity="0.5"/>
+<line x1="420" y1="115" x2="510" y2="200" stroke="#2C2C2C" stroke-width="2" opacity="0.5"/>
+<line x1="330" y1="200" x2="260" y2="285" stroke="#2C2C2C" stroke-width="2" opacity="0.5"/>
+<line x1="330" y1="200" x2="400" y2="285" stroke="#2C2C2C" stroke-width="2" opacity="0.5"/>
+<circle cx="420" cy="115" r="28" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="3"/><text x="420" y="122" font-size="20" fill="#2C2C2C" text-anchor="middle" font-weight="700" >6</text>
+<circle cx="330" cy="200" r="28" fill="#FFFFFF" stroke="#2a78d6" stroke-width="3"/><text x="330" y="207" font-size="20" fill="#2C2C2C" text-anchor="middle" font-weight="700" >4</text>
+<circle cx="510" cy="200" r="28" fill="#FFFFFF" stroke="#D62828" stroke-width="3"/><text x="510" y="207" font-size="20" fill="#2C2C2C" text-anchor="middle" font-weight="700" >2</text><text x="510" y="246" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="400" >card</text>
+<circle cx="260" cy="285" r="28" fill="#FFFFFF" stroke="#2a78d6" stroke-width="3"/><text x="260" y="292" font-size="20" fill="#2C2C2C" text-anchor="middle" font-weight="700" >9</text><text x="260" y="331" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="400" >card</text>
+<circle cx="400" cy="285" r="28" fill="#FFFFFF" stroke="#22A55A" stroke-width="3"/><text x="400" y="292" font-size="20" fill="#2C2C2C" text-anchor="middle" font-weight="700" >5</text><text x="400" y="331" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="400" >card</text>
+<circle cx="420" cy="160" r="13" fill="#8B5CF6"/><text x="420" y="166" font-size="17" fill="#FFFFFF" text-anchor="middle" font-weight="700" >+</text>
+<circle cx="330" cy="245" r="13" fill="#8B5CF6"/><text x="330" y="251" font-size="17" fill="#FFFFFF" text-anchor="middle" font-weight="700" >−</text>
+<text x="600" y="120" font-size="13" fill="#6B7280" text-anchor="start" font-weight="400" >answer at the top</text>
+<text x="600" y="205" font-size="13" fill="#6B7280" text-anchor="start" font-weight="400" >each split is one operation</text>
+<text x="600" y="290" font-size="13" fill="#6B7280" text-anchor="start" font-weight="400" >cards at the bottom</text>
+</svg>

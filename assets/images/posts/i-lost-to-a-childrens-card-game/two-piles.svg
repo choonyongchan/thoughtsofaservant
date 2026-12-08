@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 345" width="840" height="345" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Two piles of coins</title><desc id="d">Coins 2, 3 and 5 sit in the plus pile and coin 7 sits in the minus pile. The answer is the plus pile minus the minus pile, which is S minus 2P.</desc>
+<rect width="840" height="345" rx="12" fill="#FFFFFF"/>
+<text x="30" y="40" font-size="18" fill="#2C2C2C" text-anchor="start" font-weight="600" >Every + − answer is just two piles</text>
+<text x="30" y="64" font-size="13" fill="#6B7280" text-anchor="start" font-weight="400" >Which coins go into the minus pile is the only real decision.</text>
+<rect x="60" y="95" width="320" height="150" rx="12" fill="#E8F6EE" stroke="#22A55A"/>
+<text x="220" y="122" font-size="15" fill="#22A55A" text-anchor="middle" font-weight="700" >Plus pile</text>
+<circle cx="150" cy="175" r="24" fill="#22A55A" stroke="#FFFFFF" stroke-width="3"/><text x="150" y="182" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="800" >2</text>
+<circle cx="220" cy="175" r="24" fill="#22A55A" stroke="#FFFFFF" stroke-width="3"/><text x="220" y="182" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="800" >3</text>
+<circle cx="290" cy="175" r="24" fill="#22A55A" stroke="#FFFFFF" stroke-width="3"/><text x="290" y="182" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="800" >5</text>
+<text x="220" y="228" font-size="14" fill="#2C2C2C" text-anchor="middle" font-weight="600" >total 10</text>
+<rect x="460" y="95" width="320" height="150" rx="12" fill="#FBE5E5" stroke="#D62828"/>
+<text x="620" y="122" font-size="15" fill="#D62828" text-anchor="middle" font-weight="700" >Minus pile</text>
+<circle cx="620" cy="175" r="24" fill="#D62828" stroke="#FFFFFF" stroke-width="3"/><text x="620" y="182" font-size="19" fill="#FFFFFF" text-anchor="middle" font-weight="800" >7</text>
+<text x="620" y="228" font-size="14" fill="#2C2C2C" text-anchor="middle" font-weight="600" >total P = 7</text>
+<text x="420" y="182" font-size="34" fill="#2C2C2C" text-anchor="middle" font-weight="700" >−</text>
+<text x="420" y="290" font-size="15" fill="#2C2C2C" text-anchor="middle" font-weight="600" >answer = plus pile − minus pile = (S − P) − P = S − 2P</text>
+<text x="420" y="316" font-size="13" fill="#6B7280" text-anchor="middle" font-weight="400" >With S = 17 and target T = 3, we need P = (S − T) / 2 = 7. The coin 7 does it: 2 + 3 + 5 − 7 = 3.</text>
+</svg>
