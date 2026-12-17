@@ -1,11 +1,11 @@
 ---
 title: "3 Perfect AIs Played a Children's Game. Only One Taught Me What Winning Meant."
-subtitle: "Same five cards, three computer players, all playing perfectly. The one chasing the perfect answer hit it most often, and still finished first in 1 of 52 settings. The reason is the hardest problem in Classical AI."
+subtitle: "Same five cards, three computer players, all playing perfectly. The one chasing the perfect answer hit the jackpot most often, and still lose in 51 of 52 settings. The reason is the hardest problem in Classical AI."
 date: 2026-12-16
 category: Algorithms
 tags: [Algorithms, Dynamic Programming, Markov Decision Process, Game Theory, Probability]
 abstract: "A primary school game: the Game Master draws digit cards one at a time and everyone places each card in a number before the next is called. I lost three rounds with the same cards as everyone else, so I built three computer players that differ only in what they reward. Solving the game exactly as a Markov decision process (MDP), then scoring the players two ways, in competitive play and against the perfect answer, shows the perfectionist hitting the perfect answer most often and still losing to the player who simply plays for the biggest number. Choosing the reward, and the scoreboard, is harder than optimising it. Includes a game where you can test yourself against the best possible answer."
-cover: /assets/images/covers/the-perfect-player-came-last.jpg
+cover: /assets/images/covers/the-perfect-player-came-last-blackjack-ai.jpg
 comments: true
 math: true
 ---
@@ -86,39 +86,52 @@ Read it from the inside out: for each empty slot $a$, average over every next st
 Dynamic programming is why the game can be solved at all. Different games reach the same board: a 7 then a 9 can end up in the same two slots as a 9 then a 7. Plain tree search re-solves that board every time; dynamic programming solves it once and remembers. At five slots, that is 63,591 boards instead of 3.6 million possible games, and Python finishes in seconds. At nine slots, it is 58.9 million boards instead of 1.3 trillion games, which needed the low-level C.
 
 <details markdown="1">
-<summary>The whole solver in about 20 lines of Python</summary>
+<summary>The whole solver in about 35 lines of Python</summary>
 
 ```python
-from functools import lru_cache
+from functools import cache
 
-def matthew(board):                 # score the number itself
-    return int("".join(map(str, board)))
+def matthew(board):
+    """Matthew scores the number itself."""
+    return int(board)
 
-def perry(board):                   # 1 if the digits are in the best order, else 0
-    return int(list(board) == sorted(board, reverse=True))
+def perry(board):
+    """Perry scores 1 if the digits are in the best order, else 0."""
+    best_order = "".join(sorted(board, reverse=True))
+    return 1 if board == best_order else 0
 
-def solve(reward, n):
-    @lru_cache(maxsize=None)        # dynamic programming: solve each board once
-    def after(board):               # chance node: average over the next card
-        if None not in board:
-            return reward(board)
-        deck = [c for c in range(10) if c not in board]
-        return sum(choose(board, c)[0] for c in deck) / len(deck)
+def place(board, card, slot):
+    """Write the card into one slot, e.g. place("__", "5", 0) gives "5_"."""
+    return board[:slot] + card + board[slot + 1:]
 
-    def choose(board, card):        # choice node: try the card in every empty slot
-        options = [(after(board[:i] + (card,) + board[i + 1:]), i)
-                   for i, d in enumerate(board) if d is None]
-        return max(options, key=lambda o: o[0])   # ties go to the most significant slot
+@cache                              # dynamic programming: remember every board we solve
+def value(board, score):
+    """The average final score from this board, if we play every card perfectly."""
+    if "_" not in board:            # the board is full: the game is over
+        return score(board)
+    deck = [card for card in "0123456789" if card not in board]
+    total = 0
+    for card in deck:               # chance: any card left in the deck could come next
+        slot = best_slot(board, card, score)
+        total += value(place(board, card, slot), score)
+    return total / len(deck)
 
-    return after, choose
+def best_slot(board, card, score):
+    """Choice: try the card in every empty slot and keep the best one."""
+    best, best_value = None, float("-inf")
+    for slot in range(len(board)):
+        if board[slot] == "_":
+            v = value(place(board, card, slot), score)
+            if v > best_value:      # ">" keeps the first slot on a tie: the most significant one
+                best, best_value = slot, v
+    return best
 
-empty = (None,) * 3
-print(solve(matthew, 3)[0](empty))            # 715.375: Matthew's average number
-print(solve(perry, 3)[0](empty))              # 0.5806: Perry's perfect rate
-print(solve(perry, 2)[1]((None, None), 5))    # (0.556, 0): Perry puts the 5 in tens
+print(value("___", matthew))          # 715.375: Matthew's average three-digit number
+print(value("___", perry))            # 0.5806: Perry's chance of a perfect order
+print(best_slot("__", "5", perry))    # 0: with two slots, Perry puts the 5 in the tens
 ```
 
-`after` is the circle in the tree and `choose` is the triangle. Delete the `@lru_cache` line and the answers stay the same, but every board is solved again each time a game reaches it. This version covers "largest" without replacement; the other goals only change the reward and the deck.
+`value` is the circle in the tree and `best_slot` is the triangle. The cache remembers each board together with the player's score function, so Perry's and Matthew's answers never mix. Delete the `@cache` line and the answers stay the same, but every board is solved again each time a game reaches it. This version covers "largest" without replacement; the other goals only change the score function and the deck.
 
 </details>
 
@@ -297,4 +310,4 @@ Stricter goals hurt everyone, mostly through invalid numbers. At three digits, "
 
 The game's source is [`assets/js/digits-game.js`](https://github.com/choonyongchan/thoughtsofaservant/blob/main/assets/js/digits-game.js) in this blog's repository.
 
-*Cover image: [a nine of diamonds](https://unsplash.com/photos/a-red-and-white-playing-card-with-the-number-nine-3ogNDSdaFno) by [piotr sawejko](https://unsplash.com/@piotrsaw) on Unsplash, cropped.*
+*Cover image: [Robots playing blackjack](https://www.casino.org/news/wp-content/uploads/2026/09/Blackjack-AI.jpg) via [Casino.org](https://www.casino.org/news/).*
