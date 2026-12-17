@@ -1341,6 +1341,21 @@ body:not(.home-page) .site-main {
   .addsub .think .bulb { transition: none; animation: none; }
 }
 
+/* — Digits Place game (the-perfect-player-came-last post): reuses .addsub; slots are buttons with place labels — */
+#digits-game .slots { align-items: flex-start; }
+#digits-game .col { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+#digits-game .col small { font-size: 12px; line-height: 1.1; opacity: .85; text-align: center; max-width: calc(var(--cw) + 12px); }
+#digits-game .slot { background: none; padding: 0; font: inherit; cursor: pointer; }
+#digits-game .slot:disabled { cursor: default; }
+#digits-game .slot.filled { border: 0; }
+#digits-game .slot:hover:not(:disabled) { border-color: #FFD23F; background: rgba(255, 210, 63, .18); }
+#digits-game .slot:focus-visible { outline: 3px solid #FFD23F; outline-offset: 3px; }
+#digits-game .card { cursor: default; }
+@media (max-width: 600px) {
+  #digits-game .slots { gap: 4px; padding: 10px 4px; }
+  #digits-game .col small { font-size: 10px; max-width: calc(var(--cw) + 2px); }
+}
+
 /* ============================================================
    Social Share
    ============================================================ */

@@ -25,7 +25,8 @@ layout: default
             <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
                 {{ page.date | date: "%B %-d, %Y" }}
             </time>
-            {% assign words = content | number_of_words %}
+            {% comment %} Reading time counts only the text before the "# Appendix" heading. {% endcomment %}
+            {% assign words = content | split: '<h1 id="appendix"' | first | number_of_words %}
             {% assign minutes = words | divided_by: 200 | plus: 1 %}
             · <span class="post-meta__reading-time">{{ minutes }} min read</span>
         </p>

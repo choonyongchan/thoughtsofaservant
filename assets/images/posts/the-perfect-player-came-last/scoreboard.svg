@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 492" width="840" height="492" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Who wins depends on the scoreboard</title><desc id="d">In competitive play, Matthew is best in 39 of 52 settings, Brandon in 12 and Perry in 1. Perry hits the perfect answer most often in all 52 settings. Matthew has the smallest shortfall in 50 and Brandon in 2. On average Perry is perfect 32.8 percent of the time but 33.2 percent short; Matthew is perfect 21.9 percent of the time and 15.8 percent short; Brandon 23.7 percent and 20.4 percent.</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D62828"/></marker></defs>
+<rect width="840" height="492" rx="12" fill="#FFFFFF"/>
+<text x="30" y="40" font-size="18" fill="#2C2C2C" text-anchor="start" font-weight="600" >Who wins depends on the scoreboard</text>
+<text x="30" y="64" font-size="13" fill="#6B7280" text-anchor="start" font-weight="400" >Exact results over 52 settings: 3–9 digits without replacement, 3–8 with, four goals each.</text>
+<text x="30" y="104" font-size="14" fill="#2C2C2C" text-anchor="start" font-weight="700" >Best in competitive play</text>
+<text x="98" y="139" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Perry</text>
+<rect x="108" y="120" width="3.0" height="26" rx="4" fill="#257de0"/>
+<text x="119" y="139" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >1</text>
+<text x="98" y="175" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Matthew</text>
+<rect x="108" y="156" width="105.0" height="26" rx="4" fill="#f47230"/>
+<text x="221.0" y="175" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >39</text>
+<text x="98" y="211" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Brandon</text>
+<rect x="108" y="192" width="32.3" height="26" rx="4" fill="#00b894"/>
+<text x="148.30769230769232" y="211" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >12</text>
+<text x="300" y="104" font-size="14" fill="#2C2C2C" text-anchor="start" font-weight="700" >Most perfect answers</text>
+<text x="368" y="139" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Perry</text>
+<rect x="378" y="120" width="140.0" height="26" rx="4" fill="#257de0"/>
+<text x="526.0" y="139" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >52</text>
+<text x="368" y="175" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Matthew</text>
+<rect x="378" y="156" width="3.0" height="26" rx="4" fill="#f47230"/>
+<text x="389" y="175" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >0</text>
+<text x="368" y="211" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Brandon</text>
+<rect x="378" y="192" width="3.0" height="26" rx="4" fill="#00b894"/>
+<text x="389" y="211" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >0</text>
+<text x="570" y="104" font-size="14" fill="#2C2C2C" text-anchor="start" font-weight="700" >Smallest shortfall</text>
+<text x="638" y="139" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Perry</text>
+<rect x="648" y="120" width="3.0" height="26" rx="4" fill="#257de0"/>
+<text x="659" y="139" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >0</text>
+<text x="638" y="175" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Matthew</text>
+<rect x="648" y="156" width="134.6" height="26" rx="4" fill="#f47230"/>
+<text x="790.6153846153846" y="175" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >50</text>
+<text x="638" y="211" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Brandon</text>
+<rect x="648" y="192" width="5.4" height="26" rx="4" fill="#00b894"/>
+<text x="661.3846153846154" y="211" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >2</text>
+<text x="30" y="252" font-size="12" fill="#6B7280" text-anchor="start" font-weight="400" >Settings won, out of 52</text>
+<line x1="30" x2="810" y1="270" y2="270" stroke="#E5E7EB"/>
+<text x="30" y="304" font-size="14" fill="#2C2C2C" text-anchor="start" font-weight="700" >Average perfect rate (higher is better)</text>
+<text x="98" y="339" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Perry</text>
+<rect x="108" y="320" width="205.0" height="26" rx="4" fill="#257de0"/>
+<text x="321.0" y="339" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >32.8%</text>
+<text x="98" y="375" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Matthew</text>
+<rect x="108" y="356" width="136.9" height="26" rx="4" fill="#f47230"/>
+<text x="252.875" y="375" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >21.9%</text>
+<text x="98" y="411" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Brandon</text>
+<rect x="108" y="392" width="148.1" height="26" rx="4" fill="#00b894"/>
+<text x="264.125" y="411" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >23.7%</text>
+<text x="440" y="304" font-size="14" fill="#2C2C2C" text-anchor="start" font-weight="700" >Average shortfall (lower is better)</text>
+<text x="508" y="339" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Perry</text>
+<rect x="518" y="320" width="207.5" height="26" rx="4" fill="#257de0"/>
+<text x="733.5" y="339" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >33.2%</text>
+<text x="508" y="375" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Matthew</text>
+<rect x="518" y="356" width="98.8" height="26" rx="4" fill="#f47230"/>
+<text x="624.75" y="375" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >15.8%</text>
+<text x="508" y="411" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="600" >Brandon</text>
+<rect x="518" y="392" width="127.5" height="26" rx="4" fill="#00b894"/>
+<text x="653.5" y="411" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >20.4%</text>
+<text x="30" y="452" font-size="13" fill="#6B7280" text-anchor="start" font-weight="400" >Shortfall = how far below the best valid number for the cards drawn, as a percentage of it. An invalid number is 100% short.</text>
+<text x="30" y="472" font-size="13" fill="#6B7280" text-anchor="start" font-weight="400" >Perry is perfect most often and furthest from perfect on average. Matthew is rarely perfect but almost always close.</text>
+</svg>

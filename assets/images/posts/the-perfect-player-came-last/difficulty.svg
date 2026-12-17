@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 440" width="840" height="440" role="img" aria-labelledby="t d" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">Draw rate by number of digits</title><desc id="d">Without replacement the draw rate falls from 97 percent at 2 digits to 6 percent at 8 digits, then rises to 16 percent at 9 and 100 percent at 10. With replacement it falls steadily from 98 percent at 2 digits to 12 percent at 8.</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D62828"/></marker></defs>
+<rect width="840" height="440" rx="12" fill="#FFFFFF"/>
+<text x="30" y="40" font-size="18" fill="#2C2C2C" text-anchor="start" font-weight="600" >How hard is the game? Watch the draws vanish</text>
+<text x="30" y="64" font-size="13" fill="#6B7280" text-anchor="start" font-weight="400" >How often two different players end with the same number (higher = more forgiving).</text>
+<line x1="80" x2="700" y1="330.0" y2="330.0" stroke="#E5E7EB"/><text x="70" y="334.0" font-size="12" fill="#6B7280" text-anchor="end" font-weight="400" >0%</text>
+<line x1="80" x2="700" y1="272.5" y2="272.5" stroke="#E5E7EB"/><text x="70" y="276.5" font-size="12" fill="#6B7280" text-anchor="end" font-weight="400" >25%</text>
+<line x1="80" x2="700" y1="215.0" y2="215.0" stroke="#E5E7EB"/><text x="70" y="219.0" font-size="12" fill="#6B7280" text-anchor="end" font-weight="400" >50%</text>
+<line x1="80" x2="700" y1="157.5" y2="157.5" stroke="#E5E7EB"/><text x="70" y="161.5" font-size="12" fill="#6B7280" text-anchor="end" font-weight="400" >75%</text>
+<line x1="80" x2="700" y1="100.0" y2="100.0" stroke="#E5E7EB"/><text x="70" y="104.0" font-size="12" fill="#6B7280" text-anchor="end" font-weight="400" >100%</text>
+<text x="80.0" y="352" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="400" >2</text>
+<text x="157.5" y="352" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="400" >3</text>
+<text x="235.0" y="352" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="400" >4</text>
+<text x="312.5" y="352" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="400" >5</text>
+<text x="390.0" y="352" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="400" >6</text>
+<text x="467.5" y="352" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="400" >7</text>
+<text x="545.0" y="352" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="400" >8</text>
+<text x="622.5" y="352" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="400" >9</text>
+<text x="700.0" y="352" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="400" >10</text>
+<text x="390.0" y="374" font-size="12" fill="#6B7280" text-anchor="middle" font-weight="400" >number of digits</text>
+<polyline points="80.0,106.9 157.5,146.0 235.0,194.3 312.5,244.9 390.0,279.4 467.5,304.7 545.0,316.2 622.5,293.2 700.0,100.0" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="80.0" cy="106.9" r="5" fill="#257de0" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="157.5" cy="146.0" r="5" fill="#257de0" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="235.0" cy="194.3" r="5" fill="#257de0" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="312.5" cy="244.9" r="5" fill="#257de0" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="390.0" cy="279.4" r="5" fill="#257de0" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="467.5" cy="304.7" r="5" fill="#257de0" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="545.0" cy="316.2" r="5" fill="#257de0" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="622.5" cy="293.2" r="5" fill="#257de0" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="700.0" cy="100.0" r="5" fill="#257de0" stroke="#FFFFFF" stroke-width="2"/>
+<polyline points="80.0,104.6 157.5,132.2 235.0,173.6 312.5,221.9 390.0,258.7 467.5,286.3 545.0,302.4" fill="none" stroke="#f47230" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="80.0" cy="104.6" r="5" fill="#f47230" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="157.5" cy="132.2" r="5" fill="#f47230" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="235.0" cy="173.6" r="5" fill="#f47230" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="312.5" cy="221.9" r="5" fill="#f47230" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="390.0" cy="258.7" r="5" fill="#f47230" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="467.5" cy="286.3" r="5" fill="#f47230" stroke="#FFFFFF" stroke-width="2"/>
+<circle cx="545.0" cy="302.4" r="5" fill="#f47230" stroke="#FFFFFF" stroke-width="2"/>
+<text x="324.5" y="207.9" font-size="13" fill="#2C2C2C" text-anchor="start" font-weight="700" >With replacement</text>
+<text x="300.5" y="266.9" font-size="13" fill="#2C2C2C" text-anchor="end" font-weight="700" >No replacement</text>
+<text x="506.25" y="251.8" font-size="12" fill="#2C2C2C" text-anchor="middle" font-weight="600" >hardest: 7–8 digits</text>
+<text x="632.0" y="192.0" font-size="12" fill="#2C2C2C" text-anchor="end" font-weight="600" >card counting</text>
+<text x="632.0" y="208.0" font-size="12" fill="#2C2C2C" text-anchor="end" font-weight="600" >kicks in</text>
+<text x="30" y="400" font-size="13" fill="#6B7280" text-anchor="start" font-weight="400" >Without replacement the curve is a U: by 10 digits every card is known, so everyone builds 9,876,543,210. With replacement it only falls.</text>
+<text x="30" y="420" font-size="13" fill="#6B7280" text-anchor="start" font-weight="400" >With replacement, 9 and 10 digits (2.4 and 26 billion boards) were too big to solve exactly.</text>
+</svg>
